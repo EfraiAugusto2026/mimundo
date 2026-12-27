@@ -1,0 +1,157 @@
+
+3. Archivo: articulo.html
+
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artículo | Mundo Vivo & Real</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ========================================================================= -->
+  <!-- PEGA AQUÍ EL CÓDIGO DE GOOGLE ADSENSE (Script de verificación y Auto Ads)  -->
+  <!-- ========================================================================= -->
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Mundo<span>Vivo</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="article-container" id="articleContainer">
+      <div class="article-header">
+        <span class="card-badge" id="artCategory">Insectos</span>
+        <h1 id="artTitle">Las hormigas cortadoras de hojas: las primeras agricultoras del planeta</h1>
+        <div class="article-meta" id="artMeta">Publicado por Redacción Mundo Vivo · 6 min de lectura</div>
+      </div>
+
+      <div class="article-content" id="artBody">
+        <!-- El contenido completo se carga dinámicamente según el ID del artículo -->
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Mundo Vivo & Real. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos.html">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const articlesData = {
+      "1": {
+        category: "Insectos",
+        title: "Las hormigas cortadoras de hojas: las primeras agricultoras del planeta",
+        meta: "Publicado por Redacción Mundo Vivo · 6 min de lectura",
+        content: `
+          <p>Cuando observamos una larga fila de hormigas cargando trozos verdes de hojas a través del suelo del bosque o del jardín, es fácil pensar que se las llevan directamente para comerlas. Sin embargo, las hormigas cortadoras de hojas (géneros <em>Atta</em> y <em>Acromyrmex</em>) no digieren las hojas: las utilizan como abono para cultivar su propio alimento.</p>
+
+          <h2>Una granja subterránea perfeccionada durante millones de años</h2>
+          <p>En el interior de sus nidos subterráneos, que pueden alcanzar varios metros de profundidad y albergar millones de individuos, las obreras más pequeñas mastican las hojas recién cortadas, las mezclan con enzimas y las convierten en una pasta nutritiva sobre la que siembran un hongo específico.</p>
+
+          <div class="ad-container">
+            <!-- Espacio reservado para bloque de anuncio de Google AdSense -->
+          </div>
+
+          <h2>División exacta del trabajo y control de plagas</h2>
+          <p>La colonia funciona con una organización sorprendente. Las hormigas soldado protegen los senderos de depredadores, las recolectoras cortan el follaje y las jardineras cuidan el cultivo. Incluso producen bacterias beneficiosas en sus cuerpos que actúan como antibióticos naturales para evitar que hongos parásitos arruinen la cosecha.</p>
+
+          <h2>Su papel vital en el ecosistema</h2>
+          <p>Lejos de ser simples plagas, estas hormigas airean los suelos profundos, aceleran el reciclaje de nutrientes en selvas y bosques tropicales y enriquecen la tierra alrededor de sus hormigueros, favoreciendo el crecimiento de nueva vegetación.</p>
+
+          <a href="index.html" class="back-link">&larr; Volver a todos los artículos</a>
+        `
+      },
+      "2": {
+        category: "Naturaleza Viva",
+        title: "Cómo se comunican los árboles del bosque bajo tierra mediante redes de hongos",
+        meta: "Publicado por Redacción Mundo Vivo · 7 min de lectura",
+        content: `
+          <p>En la superficie, los árboles de un bosque parecen individuos aislados compitiendo por la luz del sol. Pero unos centímetros bajo nuestros pies existe una compleja red biológica que conecta sus raíces y les permite intercambiar recursos e información.</p>
+
+          <h2>La alianza entre raíces y micorrizas</h2>
+          <p>Los hongos micorrícicos envuelven y penetran las puntas de las raíces de los árboles formando filamentos microscópicos llamados hifas. A cambio de los azúcares que el árbol produce mediante la fotosíntesis, el hongo le entrega agua y minerales difíciles de absorber del suelo, como fósforo y nitrógeno.</p>
+
+          <div class="ad-container">
+            <!-- Espacio reservado para bloque de anuncio de Google AdSense -->
+          </div>
+
+          <h2>Árboles madre y señales de advertencia</h2>
+          <p>Investigaciones forestales han demostrado que los árboles más antiguos y grandes del bosque actúan como nodos centrales que transfieren carbono y nutrientes a los brotes jóvenes que crecen en la sombra. Además, cuando un árbol sufre el ataque de insectos herbívoros, envía señales químicas a través de esta red para que los árboles vecinos activen sus defensas antes de ser atacados.</p>
+
+          <a href="index.html" class="back-link">&larr; Volver a todos los artículos</a>
+        `
+      },
+      "3": {
+        category: "Curiosidades",
+        title: "Por qué algunos animales brillan en la oscuridad: el secreto de la biofluorescencia",
+        meta: "Publicado por Redacción Mundo Vivo · 5 min de lectura",
+        content: `
+          <p>Si iluminas un escorpión por la noche con una linterna de luz ultravioleta, su caparazón brillará al instante con un intenso tono verde azulado. Este fenómeno, conocido como biofluorescencia, es mucho más común en la naturaleza de lo que se pensaba hace apenas una década.</p>
+
+          <h2>Diferencia entre bioluminiscencia y biofluorescencia</h2>
+          <p>Mientras que las luciérnagas fabrican su propia luz mediante reacciones químicas internas (bioluminiscencia), los animales biofluorescentes absorben luz de alta energía invisible para el ojo humano y la reemiten en longitudes de onda visibles de colores brillantes.</p>
+
+          <div class="ad-container">
+            <!-- Espacio reservado para bloque de anuncio de Google AdSense -->
+          </div>
+
+          <h2>¿Para qué les sirve brillar?</h2>
+          <p>Los biólogos han descubierto este rasgo en corales, tortugas marinas, ranas arbóreas, camaleones e incluso en algunos mamíferos nocturnos como las ardillas voladoras. Se cree que ayuda a reconocer individuos de la misma especie al amanecer o al atardecer, camuflarse en entornos que reflejan luz UV o detectar niveles de iluminación ambiental.</p>
+
+          <a href="index.html" class="back-link">&larr; Volver a todos los artículos</a>
+        `
+      },
+      "4": {
+        category: "Vida Real",
+        title: "El caso del pueblo que recuperó su río seco plantando bosques nativos en las nacientes",
+        meta: "Publicado por Redacción Mundo Vivo · 8 min de lectura",
+        content: `
+          <p>Durante años, los agricultores de una pequeña cuenca rural vieron cómo el caudal de su río disminuía cada verano hasta convertirse en un hilo de agua turbia. La tala de árboles en las partes altas de los cerros para abrir pastizales había dejado el suelo desnudo y sin capacidad de retener la lluvia.</p>
+
+          <h2>El cambio de estrategia en las partes altas</h2>
+          <p>En lugar de construir represas costosas, los pobladores decidieron cercar las cabeceras de agua para evitar el ingreso de ganado y comenzaron a reforestar exclusivamente con especies nativas de la zona, conocidas por sus raíces profundas y su capacidad de captar neblina.</p>
+
+          <div class="ad-container">
+            <!-- Espacio reservado para bloque de anuncio de Google AdSense -->
+          </div>
+
+          <h2>Resultados visibles en menos de diez años</h2>
+          <p>Al recuperarse la cobertura vegetal y la capa de hojarasca, el suelo volvió a funcionar como una esponja natural: durante la época de lluvias el agua se filtraba lentamente hacia el subsuelo en lugar de arrastrar tierra, logrando que los manantiales antiguos volvieran a brotar de forma permanente incluso en los meses secos.</p>
+
+          <a href="index.html" class="back-link">&larr; Volver a todos los artículos</a>
+        `
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id') || "1";
+    const article = articlesData[id] || articlesData["1"];
+
+    document.title = article.title + " | Mundo Vivo & Real";
+    document.getElementById('artCategory').textContent = article.category;
+    document.getElementById('artTitle').textContent = article.title;
+    document.getElementById('artMeta').textContent = article.meta;
+    document.getElementById('artBody').innerHTML = article.content;
+  </script>
+
+</body>
+</html>

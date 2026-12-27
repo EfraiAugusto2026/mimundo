@@ -1,0 +1,63 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos y Condiciones | Mundo Vivo & Real</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ========================================================================= -->
+  <!-- PEGA AQUÍ EL CÓDIGO DE GOOGLE ADSENSE (Script de verificación y Auto Ads)  -->
+  <!-- ========================================================================= -->
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Mundo<span>Vivo</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-container">
+      <h1>Términos y Condiciones</h1>
+      <p><strong>Última actualización:</strong> Diciembre de 2026</p>
+
+      <p>Bienvenido a <strong>Mundo Vivo & Real</strong>. Al acceder y leer este sitio web, aceptas los siguientes términos y condiciones de uso.</p>
+
+      <h2>1. Propiedad Intelectual y Uso del Contenido</h2>
+      <p>Todos los artículos, textos, recopilaciones y estructura editorial publicados en <strong>Mundo Vivo & Real</strong> están protegidos por derechos de autor. Puedes compartir los enlaces de nuestras publicaciones libremente en redes sociales, pero no está permitida la copia íntegra o reproducción automatizada de los artículos sin autorización previa.</p>
+
+      <h2>2. Fines Divulgativos e Informativos</h2>
+      <p>El contenido de este portal sobre naturaleza, insectos, curiosidades y casos de la vida real tiene carácter exclusivamente divulgativo, cultural y educativo.</p>
+
+      <h2>3. Enlaces Externos y Anuncios</h2>
+      <p>Este sitio web puede incluir enlaces hacia fuentes externas de referencia y mostrar espacios publicitarios gestionados por plataformas como Google AdSense. No somos responsables del contenido ni de las políticas de privacidad de sitios web externos.</p>
+
+      <h2>4. Cambios en los Términos</h2>
+      <p>Nos reservamos el derecho de actualizar estos Términos y Condiciones cuando sea necesario para mantener el buen funcionamiento del sitio.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Mundo Vivo & Real. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos.html">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

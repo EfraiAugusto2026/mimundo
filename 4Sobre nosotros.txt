@@ -1,0 +1,58 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nosotros | Mundo Vivo & Real</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ========================================================================= -->
+  <!-- PEGA AQUÍ EL CÓDIGO DE GOOGLE ADSENSE (Script de verificación y Auto Ads)  -->
+  <!-- ========================================================================= -->
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Mundo<span>Vivo</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html" class="active">Sobre nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-container">
+      <h1>Sobre Nosotros</h1>
+      <p><strong>Mundo Vivo & Real</strong> es una revista digital independiente creada para divulgar historias fascinantes sobre la naturaleza viva, el comportamiento de los insectos, curiosidades científicas y casos documentados de la vida real.</p>
+
+      <h2>Nuestra Misión Editorial</h2>
+      <p>Creemos que observar con atención el mundo natural y las historias humanas reales nos permite comprender mejor el entorno que habitamos. Nuestro objetivo es transformar datos científicos, investigaciones biológicas y crónicas reales en lecturas claras, entretenidas y accesibles para todo tipo de público.</p>
+
+      <h2>Compromiso de Calidad y Originalidad</h2>
+      <p>Cada artículo publicado en este portal es redactado y revisado cuidadosamente por nuestro equipo editorial, priorizando fuentes verificadas, lenguaje comprensible y respeto por la biodiversidad y los hechos reales.</p>
+
+      <h2>¿Quieres ponerte en contacto?</h2>
+      <p>Si deseas compartir una historia real, sugerir un tema sobre fauna o flora, o realizar una consulta editorial, escríbenos desde nuestra sección de <a href="contacto.html">Contacto</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Mundo Vivo & Real. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos.html">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

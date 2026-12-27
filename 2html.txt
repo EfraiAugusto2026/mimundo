@@ -1,0 +1,158 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Vivo & Real | Naturaleza, Insectos, Curiosidades y Casos Reales</title>
+  <meta name="description" content="Revista digital sobre naturaleza viva, el fascinante mundo de los insectos, curiosidades científicas y relatos sorprendentes de la vida real.">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ========================================================================= -->
+  <!-- PEGA AQUÍ EL CÓDIGO DE GOOGLE ADSENSE (Script de verificación y Auto Ads)  -->
+  <!-- Ejemplo:                                                                  -->
+  <!-- <script async src="https://googlesyndication.com" crossorigin="anonymous"></script> -->
+  <!-- ========================================================================= -->
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Mundo<span>Vivo</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" data-nav="todas" class="active">Inicio</a></li>
+          <li><a href="#naturaleza" data-nav="Naturaleza Viva">Naturaleza Viva</a></li>
+          <li><a href="#insectos" data-nav="Insectos">Insectos</a></li>
+          <li><a href="#curiosidades" data-nav="Curiosidades">Curiosidades</a></li>
+          <li><a href="#casos" data-nav="Vida Real">Vida Real</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Explorando la Naturaleza Viva, Insectos y Casos de la Vida Real</h1>
+      <p>Artículos documentados, historias sorprendentes de la naturaleza y fenómenos reales explicados de forma clara y entretenida.</p>
+    </section>
+
+    <div class="category-bar" id="categoryBar">
+      <button class="cat-btn active" data-category="todas">Todos los artículos</button>
+      <button class="cat-btn" data-category="Naturaleza Viva">Naturaleza Viva</button>
+      <button class="cat-btn" data-category="Insectos">Insectos</button>
+      <button class="cat-btn" data-category="Curiosidades">Curiosidades</button>
+      <button class="cat-btn" data-category="Vida Real">Casos de la Vida Real</button>
+    </div>
+
+    <section class="articles-grid" id="articlesGrid">
+      <article class="card" data-category="Insectos">
+        <div class="card-body">
+          <span class="card-badge">Insectos</span>
+          <h2 class="card-title">
+            <a href="articulo.html?id=1">Las hormigas cortadoras de hojas: las primeras agricultoras del planeta</a>
+          </h2>
+          <p class="card-excerpt">Millones de años antes de que los humanos sembraran la tierra, estas hormigas desarrollaron granjas subterráneas de hongos con sistemas de ventilación.</p>
+          <div class="card-meta">
+            <span>Redacción Mundo Vivo</span>
+            <span>6 min de lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="Naturaleza Viva">
+        <div class="card-body">
+          <span class="card-badge">Naturaleza Viva</span>
+          <h2 class="card-title">
+            <a href="articulo.html?id=2">Cómo se comunican los árboles del bosque bajo tierra mediante redes de hongos</a>
+          </h2>
+          <p class="card-excerpt">Descubre cómo las raíces y los hongos micorrícicos forman una red subterránea capaz de compartir nutrientes y enviar alertas ante plagas.</p>
+          <div class="card-meta">
+            <span>Redacción Mundo Vivo</span>
+            <span>7 min de lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="Curiosidades">
+        <div class="card-body">
+          <span class="card-badge">Curiosidades</span>
+          <h2 class="card-title">
+            <a href="articulo.html?id=3">Por qué algunos animales brillan en la oscuridad: el secreto de la biofluorescencia</a>
+          </h2>
+          <p class="card-excerpt">Desde escorpiones hasta ciertos anfibios y aves nocturnas, la ciencia sigue descubriendo especies que absorben luz ultravioleta y emiten colores neón.</p>
+          <div class="card-meta">
+            <span>Redacción Mundo Vivo</span>
+            <span>5 min de lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="Vida Real">
+        <div class="card-body">
+          <span class="card-badge">Casos de la Vida Real</span>
+          <h2 class="card-title">
+            <a href="articulo.html?id=4">El caso del pueblo que recuperó su río seco plantando bosques nativos en las nacientes</a>
+          </h2>
+          <p class="card-excerpt">La historia real de cómo una comunidad rural logró que sus manantiales volvieran a brotar en menos de una década restaurando la vegetación local.</p>
+          <div class="card-meta">
+            <span>Redacción Mundo Vivo</span>
+            <span>8 min de lectura</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Mundo Vivo & Real. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos.html">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.cat-btn');
+    const navLinks = document.querySelectorAll('.nav-links a[data-nav]');
+    const cards = document.querySelectorAll('.card');
+
+    function filterByCategory(category) {
+      buttons.forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-category') === category);
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('data-nav') === category);
+      });
+      cards.forEach(card => {
+        if (category === 'todas' || card.getAttribute('data-category') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterByCategory(btn.getAttribute('data-category'));
+      });
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        const cat = link.getAttribute('data-nav');
+        if (cat) {
+          e.preventDefault();
+          filterByCategory(cat);
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad | Mundo Vivo & Real</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ========================================================================= -->
+  <!-- PEGA AQUÍ EL CÓDIGO DE GOOGLE ADSENSE (Script de verificación y Auto Ads)  -->
+  <!-- ========================================================================= -->
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Mundo<span>Vivo</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-container">
+      <h1>Política de Privacidad</h1>
+      <p><strong>Última actualización:</strong> Diciembre de 2026</p>
+
+      <p>En <strong>Mundo Vivo & Real</strong> respetamos y protegemos la privacidad de nuestros lectores. Este documento detalla qué información se recopila cuando visitas nuestro sitio web y cómo se utiliza.</p>
+
+      <h2>1. Archivos de registro (Log Files)</h2>
+      <p>Como ocurre en la mayoría de los sitios web, utilizamos archivos de registro estándar. Estos registros incluyen direcciones de protocolo de Internet (IP), tipo de navegador, proveedor de servicios de Internet (ISP), fecha y hora de acceso y páginas visitadas. Estos datos no permiten identificar personalmente a ningún usuario y se emplean para analizar tendencias y administrar el sitio.</p>
+
+      <h2>2. Uso de Cookies y Tecnologías Similares</h2>
+      <p>Nuestro sitio web utiliza cookies para almacenar preferencias de navegación y mejorar la experiencia del usuario al cargar nuestras páginas y artículos.</p>
+
+      <h2>3. Publicidad y Cookies de Google AdSense (DoubleClick DART)</h2>
+      <p>Google es un proveedor externo que utiliza cookies para publicar anuncios en nuestro sitio web:</p>
+      <ul>
+        <li>El uso de la cookie DART por parte de Google y sus socios permite mostrar anuncios a los usuarios basados en las visitas realizadas a <strong>Mundo Vivo & Real</strong> y a otros sitios de Internet.</li>
+        <li>Los usuarios pueden inhabilitar el uso de la publicidad personalizada ingresando en la <a href="https://google.com" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a>.</li>
+        <li>También puedes gestionar o bloquear las cookies directamente desde la configuración de tu navegador web en cualquier momento.</li>
+      </ul>
+
+      <h2>4. Datos enviados mediante el formulario de contacto</h2>
+      <p>La información que nos envíes voluntariamente a través de nuestro formulario de contacto (nombre y correo electrónico) se usa únicamente para responder a tu mensaje y nunca se vende ni comparte con terceros.</p>
+
+      <h2>5. Consentimiento</h2>
+      <p>Al navegar y utilizar este sitio web, aceptas los términos descritos en esta Política de Privacidad.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Mundo Vivo & Real. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos.html">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
